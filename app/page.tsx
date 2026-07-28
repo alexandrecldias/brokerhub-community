@@ -4,8 +4,8 @@ import { useState } from "react";
 
 const featuredProjects = [
   {
-    name: "Residencial Lancelot",
-    location: "Zona Norte, Londrina",
+    name: "Nome do Emprendimento",
+    location: "Endereco",
     tag: "Minha Casa Minha Vida",
     highlights: [
       "Piscina Adulto e Infantil",
@@ -13,29 +13,7 @@ const featuredProjects = [
       "Pet Place",
       "Playground",
     ],
-  },
-  {
-    name: "Residencial Linz",
-    location: "Sabará III, Londrina",
-    tag: "Lançamento",
-    highlights: [
-      "Sacada com churrasqueira",
-      "2 elevadores por torre",
-      "Espaço gourmet",
-      "Salão de festas",
-    ],
-  },
-  {
-    name: "Residencial La Roche",
-    location: "Zona Leste, Londrina",
-    tag: "Pronto para morar",
-    highlights: [
-      "Piscina e Espaço Gourmet",
-      "Segurança 24h",
-      "Bicicletário",
-      "Áreas de convivência",
-    ],
-  },
+  }
 ];
 
 const faqItems = [
@@ -45,9 +23,9 @@ const faqItems = [
       "O programa federal oferece subsídios de até R$ 47.500 para famílias com renda de até R$ 4.500, taxa de juros reduzida e uso do FGTS como entrada.",
   },
   {
-    question: "Quais regiões têm mais valorização em Londrina?",
+    question: "Quais regiões têm mais valorização em São Paulo?",
     answer:
-      "A Zona Norte e a Zona Leste são os principais polos de crescimento e valorização, com empreendimentos estratégicos e completo mix de lazer.",
+      "A Zona Leste são os principais polos de crescimento e valorização, com empreendimentos estratégicos e completo mix de lazer.",
   },
   {
     question: "Como posso simular o financiamento?",
@@ -130,10 +108,10 @@ export default function Home() {
           <div className="mx-auto flex min-h-[calc(100vh-76px)] max-w-7xl flex-col justify-center px-6 py-20 sm:py-24">
             <div className="max-w-3xl">
               <span className="inline-flex items-center gap-2 rounded-full bg-orange-500/15 px-4 py-2 text-sm font-semibold text-orange-200 backdrop-blur-sm">
-                <span className="text-orange-300">★</span> Mais de 200 clientes satisfeitos
+                <span className="text-orange-300">★</span> Diversos Clientes Satisfeitos
               </span>
               <h1 className="mt-8 text-5xl font-semibold leading-tight tracking-tight text-white sm:text-6xl">
-                Viva seu novo imóvel em <span className="text-orange-300">Londrina</span>
+                Viva seu novo imóvel em <span className="text-orange-300">São Paulo</span>
               </h1>
               <p className="mt-6 max-w-2xl text-base leading-8 text-slate-200 sm:text-lg">
                 Lançamentos, pré-lançamentos e obras em construção com condições especiais. Atendimento personalizado e acompanhamento completo.
@@ -181,7 +159,7 @@ export default function Home() {
               <p className="text-sm uppercase tracking-[0.24em] text-orange-300">Empreendimentos</p>
               <h2 className="mt-4 text-4xl font-semibold tracking-tight">Projetos com localização estratégica e lazer completo</h2>
               <p className="mt-4 text-lg leading-8 text-slate-300">
-                Trabalhamos com lançamentos, empreendimentos prontos e projetos Minha Casa Minha Vida para clientes de Londrina e região.
+                Trabalhamos com lançamentos, empreendimentos prontos e projetos Minha Casa Minha Vida para clientes de São Paulo e região.
               </p>
             </div>
 
@@ -225,7 +203,7 @@ export default function Home() {
             <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
               <div>
                 <p className="text-sm uppercase tracking-[0.24em] text-orange-500">Financiamento</p>
-                <h2 className="mt-4 text-4xl font-semibold tracking-tight">Entenda o Minha Casa Minha Vida em Londrina e Cambé</h2>
+                <h2 className="mt-4 text-4xl font-semibold tracking-tight">Entenda o Minha Casa Minha Vida em São Paulo</h2>
                 <p className="mt-4 text-lg leading-8 text-slate-600">
                   O programa federal oferece subsídios e taxas de juros reduzidas, além de permitir uso do FGTS como entrada. Nós acompanhamos cada etapa do processo para a sua aprovação.
                 </p>
@@ -272,7 +250,7 @@ export default function Home() {
                   <div className="rounded-3xl bg-slate-800/80 p-6">
                     <p className="text-sm uppercase tracking-[0.24em] text-orange-300">Telefone</p>
                     <a href="tel:+5543999999999" className="mt-3 block text-2xl font-semibold text-white">
-                      (43) 99999-9999
+                      (11) 99999-9999
                     </a>
                   </div>
                   <div className="rounded-3xl bg-slate-800/80 p-6">
@@ -283,7 +261,7 @@ export default function Home() {
                   </div>
                   <div className="rounded-3xl bg-orange-500/10 p-6">
                     <p className="text-sm uppercase tracking-[0.24em] text-orange-300">Localização</p>
-                    <p className="mt-3 text-slate-200">Londrina, PR — Atendimento digital e presencial.</p>
+                    <p className="mt-3 text-slate-200">São Paulo, SP — Atendimento digital e presencial.</p>
                   </div>
                 </div>
               </div>
